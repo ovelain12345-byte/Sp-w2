@@ -1,0 +1,26 @@
+#include <iostream>
+#include <conio.h>
+using namespace std;
+int main() {
+	int num = 0;
+	setlocale(0, "");
+	while (true) {
+				cout << "Введите число для обратного отсчёта\n";
+				cin >> num;
+				system("cls");
+			while (true) {
+				if (num < 0) {
+					cout << "Введите число больше 1\n";
+					num == 0;
+					break;
+				}
+				else {
+					if (num <= 0) {
+						cout << "Старт!";
+						return 1;
+					}
+					cout << num-- << endl;
+				}
+			}
+		}
+	}
